@@ -1,0 +1,15 @@
+[package]
+name = "slint_gpu_waveform"
+version = "0.1.0"
+edition = "2021"
+build = "build.rs"
+
+[dependencies]
+slint = { version = "1.15.1", features = ["backend-winit"] }
+cpal = "0.15"
+wgpu = "0.19"
+pollster = "0.3"
+bytemuck = "1.14"
+
+[build-dependencies]
+slint-build = "1.15.1"

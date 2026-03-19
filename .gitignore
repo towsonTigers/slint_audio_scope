@@ -1,0 +1,28 @@
+# Rust build output
+/target/
+
+# Cargo lock (optional for binaries; keep for apps, ignore for libraries)
+# Cargo.lock
+
+# Backup files
+**/*.rs.bk
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Generated Slint artifacts (optional, usually inside target anyway)
+ui/*.slint.rs

@@ -1,0 +1,12 @@
+export component MainWindow inherits Window {
+    width: 800px;
+    height: 400px;
+
+    in property <image> waveform_image;
+
+    Image {
+        source: waveform_image;
+        width: parent.width;
+        height: parent.height;
+    }
+}
